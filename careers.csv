@@ -1,0 +1,17 @@
+Category,Career,Skills,Salary,Demand,Trend
+AI & Data,Data Scientist,python;statistics;pandas;machine learning;data visualization;numpy;sql;deep learning,8-22 LPA,8,9
+AI & Data,ML Engineer,python;tensorflow;pytorch;deep learning;ml;docker;kubernetes;cloud,10-28 LPA,9,9
+AI & Data,AI Engineer,python;nlp;transformers;deep learning;ml;prompt engineering,12-30 LPA,9,10
+AI & Data,Data Engineer,python;spark;hadoop;sql;databases;etl;aws;big data,9-25 LPA,8,8
+AI & Data,NLP Engineer,python;nlp;bert;transformers;text processing,10-26 LPA,8,9
+Web Development,Frontend Developer,html;css;javascript;react;typescript;ui;responsive design,6-18 LPA,7,7
+Web Development,Backend Developer,python;nodejs;databases;api;django;flask;authentication,7-20 LPA,8,8
+Web Development,Full Stack Developer,html;css;javascript;python;react;databases;api,8-22 LPA,9,8
+Web Development,DevOps Engineer,docker;kubernetes;ci/cd;linux;aws;terraform,10-25 LPA,9,9
+Cybersecurity,Security Analyst,networking;linux;security;cryptography;siem,7-20 LPA,9,8
+Cybersecurity,Ethical Hacker,penetration testing;security;linux;networking;kali linux,8-22 LPA,9,8
+Cloud & Infrastructure,Cloud Engineer,aws;azure;cloud;docker;kubernetes,9-24 LPA,9,9
+Cloud & Infrastructure,Site Reliability Engineer,linux;docker;kubernetes;monitoring;automation,10-26 LPA,9,9
+Core CS & Hardware,Embedded Engineer,c;microcontrollers;iot;electronics,6-18 LPA,7,7
+Core CS & Hardware,Robotics Engineer,python;ros;electronics;control systems,8-20 LPA,8,8
+Core CS & Hardware,Game Developer,unity;c#;game design;3d modeling,6-18 LPA,7,7
